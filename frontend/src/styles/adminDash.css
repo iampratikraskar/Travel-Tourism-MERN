@@ -1,0 +1,155 @@
+/* ================= DASHBOARD BACKGROUND ================= */
+
+.admin-dashboard{
+    background:#f5f7fb;
+    min-height:100vh;
+}
+
+
+/* ================= SIDEBAR ================= */
+
+.admin-dashboard .bg-light{
+    background:#ffffff !important;
+    border-right:1px solid #e5e7eb;
+}
+
+.admin-dashboard h4{
+    color:#1e293b;
+}
+
+/* Sidebar Buttons */
+
+.admin-dashboard .nav-link{
+    border-radius:8px;
+    padding:10px 14px;
+    transition:all 0.25s ease;
+    font-weight:500;
+}
+
+.admin-dashboard .nav-link:hover{
+    background:#f1f5f9;
+}
+
+.admin-dashboard .nav-link.active{
+    background:#facc15 !important;
+    font-weight:600;
+}
+
+
+/* ================= MAIN CONTENT ================= */
+
+.admin-dashboard .flex-grow-1{
+    background:#f8fafc;
+}
+
+
+/* ================= CARDS ================= */
+
+.card{
+    border-radius:12px !important;
+}
+
+.card.shadow-sm{
+    box-shadow:0 4px 15px rgba(0,0,0,0.05) !important;
+}
+
+.card.shadow{
+    box-shadow:0 6px 18px rgba(0,0,0,0.08) !important;
+}
+
+.card h5{
+    font-weight:600;
+}
+
+
+/* ================= FORM ================= */
+
+.form-label{
+    font-weight:500;
+    color:#334155;
+}
+
+.form-control{
+    border-radius:8px;
+    border:1px solid #d1d5db;
+}
+
+.form-control:focus{
+    border-color:#0ea5e9;
+    box-shadow:0 0 0 0.15rem rgba(14,165,233,0.2);
+}
+
+
+/* ================= BUTTONS ================= */
+
+.btn-success{
+    background:#16a34a;
+    border:none;
+    border-radius:8px;
+    padding:8px 18px;
+}
+
+.btn-success:hover{
+    background:#15803d;
+}
+
+.btn-outline-danger{
+    border-radius:6px;
+}
+
+
+/* ================= TABLE ================= */
+
+.table{
+    font-size:0.95rem;
+}
+
+.table thead{
+    background:#f1f5f9;
+}
+
+.table th{
+    font-weight:600;
+    color:#1e293b;
+}
+
+.table td{
+    color:#475569;
+}
+
+.table-hover tbody tr:hover{
+    background:#f8fafc;
+}
+
+
+/* ================= IMAGE PREVIEW ================= */
+
+.admin-tour-img{
+    width:60px;
+    height:40px;
+    object-fit:cover;
+    border-radius:6px;
+}
+
+
+/* ================= EMPTY MESSAGE ================= */
+
+.text-muted{
+    font-size:0.95rem;
+}
+
+
+/* ================= SCROLLBAR ================= */
+
+.flex-grow-1::-webkit-scrollbar{
+    width:6px;
+}
+
+.flex-grow-1::-webkit-scrollbar-thumb{
+    background:#cbd5f5;
+    border-radius:10px;
+}
+
+.flex-grow-1::-webkit-scrollbar-thumb:hover{
+    background:#94a3b8;
+}

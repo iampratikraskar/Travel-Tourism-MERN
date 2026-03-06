@@ -1,0 +1,157 @@
+/* ========= HERO SECTION ========= */
+
+.hero__subtitle img{
+    width: 2.3rem;
+    height: 2.3rem;
+}
+
+.hero__content h1{
+    font-size: 3.2rem;
+    font-weight: 700;
+    margin-top: 1rem;
+    margin-bottom: 1.5rem;
+    color: #1e293b;
+    line-height: 1.3;
+}
+
+.hero__content h1.highlight{
+    color: #0ea5e9;
+}
+
+.hero__content p{
+    font-size: 1.1rem;
+    color: #64748b;
+    line-height: 1.9rem;
+}
+
+/* Hero Images */
+
+.hero__img-box img,
+.hero__img-box video{
+    width: 100%;
+    height: 350px;
+    border-radius: 18px;
+    border: none;
+    object-fit: cover;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+}
+
+.hero__img-box img:hover,
+.hero__img-box video:hover{
+    transform: scale(1.03);
+}
+
+.hero__content{
+    padding-top: 3.5rem;
+}
+
+.hero__img-box{
+    padding-top: 2rem;
+}
+
+
+/* ========= SERVICES SECTION ========= */
+
+.services__subtitle{
+    font-size: 2.1rem;
+    font-weight: 600;
+    color: #0ea5e9;
+    font-family: var(--subtitle-font-name);
+}
+
+.services__title{
+    font-size: 2.5rem;
+    font-weight: 600;
+    color: #1e293b;
+}
+
+
+/* ========= FEATURED TOURS ========= */
+
+.featured__tour-title{
+    font-size: 2.3rem;
+    font-weight: 600;
+    color: #1e293b;
+}
+
+
+/* ========= EXPERIENCE SECTION ========= */
+
+.experience__content h2{
+    font-size: 2.5rem;
+    margin-top: 1rem;
+    font-weight: 600;
+    color: #1e293b;
+}
+
+.experience__content p{
+    font-size: 1.1rem;
+    color: #64748b;
+    margin-top: 1rem;
+}
+
+.counter__wrapper{
+    margin-top: 2.5rem;
+}
+
+/* Counter boxes */
+
+.counter__box span{
+    width: 70px;
+    height: 70px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg,#0ea5e9,#0284c7);
+    color: #fff;
+    font-size: 1.6rem;
+    font-weight: 600;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(14,165,233,0.3);
+}
+
+.counter__box h6{
+    font-size: 1.05rem;
+    margin-top: 0.7rem;
+    color: #64748b;
+}
+
+
+/* ========= EXPERIENCE IMAGE ========= */
+
+.experience__img img{
+    width: 90%;
+    border-radius: 20px;
+    box-shadow: 0 12px 35px rgba(0,0,0,0.1);
+}
+
+
+/* ========= GALLERY ========= */
+
+.gallery__title{
+    font-size: 2.3rem;
+    margin-bottom: 2.5rem;
+    margin-top: 1rem;
+    color: #1e293b;
+}
+
+.masonry__img{
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.35s ease;
+}
+
+.masonry__img:hover{
+    transform: scale(1.08);
+}
+
+
+/* ========= TESTIMONIAL ========= */
+
+.testomonial__title{
+    font-size: 2.3rem;
+    margin-top: 1rem;
+    color: #1e293b;
+}
